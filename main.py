@@ -1,1 +1,8 @@
-print("I left with folded shirts and came home carrying sand, ticket stubs, and the smell of rain in a city I already miss.")
+LINE = (
+    "I held all you packed and all you avoided; now I wait by the door, "
+    "half-unzipped, smelling of elsewhere."
+)
+def main():
+    print(f"{LINE}")
+if __name__ == "__main__":
+    main()
